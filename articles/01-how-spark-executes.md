@@ -246,9 +246,7 @@ Spark UI Home
 
 If the maximum task runtime is dramatically higher than the median runtime, you've likely identified **data skew**.
 
-> **📍 Screenshot Placeholder**
->
-> Spark UI with annotations for Jobs, Stages, Shuffle Read/Write and Task Metrics.
+![Image Description](..\images\job_img2.png)
 
 ---
 

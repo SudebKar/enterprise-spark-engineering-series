@@ -13,5 +13,7 @@ def create_spark_session():
 
 if __name__ == "__main__":
     spark = create_spark_session()
-    print(spark)
+    df = spark.read.csv(".\\datasets\\employees.csv", header=True, inferSchema=True)
+    df.printSchema()
+    df.show()
     spark.stop()
