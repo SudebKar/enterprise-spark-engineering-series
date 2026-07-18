@@ -346,4 +346,7 @@ We'll dive into:
 
 ---
 
+## Resources
+
+> GitHub Code: https://github.com/SudebKar/enterprise-spark-engineering-series
 
